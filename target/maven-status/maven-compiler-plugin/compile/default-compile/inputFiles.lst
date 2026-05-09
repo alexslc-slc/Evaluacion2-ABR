@@ -1,0 +1,16 @@
+C:\Users\Alexander\Documents\NetBeansProjects\ABR2\src\main\java\com\techglobal\connection\AppInitListener.java
+C:\Users\Alexander\Documents\NetBeansProjects\ABR2\src\main\java\com\techglobal\connection\MongoConnection.java
+C:\Users\Alexander\Documents\NetBeansProjects\ABR2\src\main\java\com\techglobal\connection\MySQLConnection.java
+C:\Users\Alexander\Documents\NetBeansProjects\ABR2\src\main\java\com\techglobal\connection\TxtConfig.java
+C:\Users\Alexander\Documents\NetBeansProjects\ABR2\src\main\java\com\techglobal\controller\ClienteServlet.java
+C:\Users\Alexander\Documents\NetBeansProjects\ABR2\src\main\java\com\techglobal\controller\RubroServlet.java
+C:\Users\Alexander\Documents\NetBeansProjects\ABR2\src\main\java\com\techglobal\dao\ClienteDAO.java
+C:\Users\Alexander\Documents\NetBeansProjects\ABR2\src\main\java\com\techglobal\dao\mongo\ClienteMongoDAO.java
+C:\Users\Alexander\Documents\NetBeansProjects\ABR2\src\main\java\com\techglobal\dao\mongo\RubroMongoDAO.java
+C:\Users\Alexander\Documents\NetBeansProjects\ABR2\src\main\java\com\techglobal\dao\mysql\ClienteMySQLDAO.java
+C:\Users\Alexander\Documents\NetBeansProjects\ABR2\src\main\java\com\techglobal\dao\mysql\RubroMySQLDAO.java
+C:\Users\Alexander\Documents\NetBeansProjects\ABR2\src\main\java\com\techglobal\dao\RubroDAO.java
+C:\Users\Alexander\Documents\NetBeansProjects\ABR2\src\main\java\com\techglobal\dao\txt\ClienteTxtDAO.java
+C:\Users\Alexander\Documents\NetBeansProjects\ABR2\src\main\java\com\techglobal\dao\txt\RubroTxtDAO.java
+C:\Users\Alexander\Documents\NetBeansProjects\ABR2\src\main\java\com\techglobal\model\Cliente.java
+C:\Users\Alexander\Documents\NetBeansProjects\ABR2\src\main\java\com\techglobal\model\Rubro.java

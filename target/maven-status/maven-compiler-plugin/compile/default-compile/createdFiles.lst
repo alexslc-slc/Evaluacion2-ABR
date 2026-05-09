@@ -1,0 +1,16 @@
+com\techglobal\dao\mongo\ClienteMongoDAO.class
+com\techglobal\model\Cliente.class
+com\techglobal\dao\txt\RubroTxtDAO.class
+com\techglobal\connection\AppInitListener.class
+com\techglobal\dao\mongo\RubroMongoDAO.class
+com\techglobal\connection\MongoConnection.class
+com\techglobal\dao\mysql\ClienteMySQLDAO.class
+com\techglobal\connection\TxtConfig.class
+com\techglobal\connection\MySQLConnection.class
+com\techglobal\controller\RubroServlet.class
+com\techglobal\dao\mysql\RubroMySQLDAO.class
+com\techglobal\dao\txt\ClienteTxtDAO.class
+com\techglobal\controller\ClienteServlet.class
+com\techglobal\model\Rubro.class
+com\techglobal\dao\ClienteDAO.class
+com\techglobal\dao\RubroDAO.class
